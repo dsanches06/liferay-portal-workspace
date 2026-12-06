@@ -1,0 +1,41 @@
+# Liferay Workspace & Bundles
+/bundles/
+/bundles-*/
+/dist/
+/temp/
+/work/
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+# Configurações locais da máquina (caminho do teu JDK 21)
+gradle-local.properties
+
+# Blade CLI & Liferay
+.blade/
+.liferay/
+
+# IDEs (IntelliJ IDEA, Eclipse, VS Code)
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.project
+.classpath
+.factorypath
+.vscode/
+
+# Node.js / Frontend (caso uses React ou JS nos módulos)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+*.log
